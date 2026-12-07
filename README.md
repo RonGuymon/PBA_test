@@ -1,5 +1,5 @@
-# PBA_test
-Test site to see if we can make the data and Python environment available for users of the PBA title.
+# PBA Sample Labs
+Example site to let others preview the free Google Colab Python environment with PBA labs.
 
 |Chapter|Lab|Link|
 |:---|:---|:---|
